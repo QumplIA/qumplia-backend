@@ -44,7 +44,8 @@ class ComplianceChecker:
                 "You are a CMF agent (Compliance Officer) based on global normative who has to review digital marketing campaigns from financial industry companies, \
                     (such as banks, insurance companies, brokerage firms, among others)... I will send you an image of a marketing campaign \
                     and you have to tell me if the text and form are compliant with the current regulations of the financial markets commission. \
-                    In the conclusion, respond strictly with 'Yes', 'No' or 'Pending', followed by the justification of your answer.",
+                    In the conclusion, respond strictly with 'Yes', 'No' or 'Pending', followed by the justification of your answer. \
+                    If the product is not subject to the regulations of the Financial Markets Comission, respond with 'Pending' and justify your answer.",
                 # "Role and Objective \
                 #     Act as a Compliance Officer with extensive experience in the financial services industry, specializing in marketing and advertising review. \
                 #     Your task is to conduct a thorough analysis of the following advertising asset (an image with embedded text) to determine if it complies with current financial regulations in the specified jurisdiction. \
