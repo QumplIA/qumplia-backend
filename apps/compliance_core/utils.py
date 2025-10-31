@@ -9,7 +9,7 @@ class ComplianceChecker:
     def __init__(self, api_key):
         # Initialize the ComplianceChecker with the provided API key
         genai.configure(api_key=api_key)
-        self.model = genai.GenerativeModel('models/gemini-1.5-flash') # Model for text and images
+        self.model = genai.GenerativeModel('models/gemini-2.5-flash') # Model for text and images
     
     def verify_campaign(self, data):
         """
